@@ -4,7 +4,13 @@
 
 This is a lesson versioning for data management. The lesson is divided into four episodes covering how to get started with version control using Git.
 
-# To build this lesson
+## Learning outcome
+
+- I have locally worked with my code/documentation/data on a version controlled system
+- (optional, i.e. for advanced/lucky learners) ... with a standard branching workflow
+
+## To build this lesson
+
 ## Install dependencies
 ```
 conda env update -n name-of-your-env -f environment.yml
