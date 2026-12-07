@@ -50,3 +50,14 @@ Time |Session
 15:00|Assist
 
 Next step: discuss with TA and previous teacher.
+
+## 14:04
+
+Ah, I have already been committing to the wrong branch.
+I assumed the main branch is the `main` branch.
+Instead, it is `gh-pages`.
+
+Yes, I should definitely read the manual,
+as there are also Forks being used.
+
+![branches and forks](20261207_branches.png)
