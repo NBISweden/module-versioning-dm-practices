@@ -34,8 +34,19 @@ I think this is enough content for an advanced learner.
 I remember the spread in skills when I attended the course, so I need
 to be learner-centered and have an IRL mechanism to pace myself.
 
+This would make the schedule something like:
+
+Time |Session
+-----|--------------
+09:00|Not me: Feedback Day 2
+09:10|Session 1
+10:10|Coffee
+10:30|Session 2
+11:15|Break
+11:30|Session 3
+11:55|Invite anonymous feedback
+12:00|Lunch
+13:00|Not me: something
+15:00|Assist
+
 Next step: discuss with TA and previous teacher.
-
-
-
-
