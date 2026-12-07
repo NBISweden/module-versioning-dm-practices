@@ -1,4 +1,7 @@
 # Versioning of data and code
+
+[![DOI](https://zenodo.org/badge/github/317571075.svg)](https://doi.org/10.5281/zenodo.24918454)
+
 This is a lesson versioning for data management. The lesson is divided into four episodes covering how to get started with version control using Git.
 
 # To build this lesson
