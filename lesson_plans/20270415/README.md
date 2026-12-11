@@ -44,7 +44,7 @@ Time |Session
 10:30|Session 2
 11:15|Break
 11:30|Session 3
-11:55|Invite anonymous feedback
+11:50|Invite anonymous feedback
 12:00|Lunch
 13:00|Not me: something
 15:00|Assist
@@ -111,11 +111,16 @@ artificial; I want something more subtle. Or maybe I pretend to
 ignore people that may have social, by cold calling pseudo-randomly (i.e.
 only people that seem not too shy).
 
+I decided to give 10 minutes to the anonymous feedback, as I want the
+learners to have the time. I also should walk out of the room,
+to help them be truthful. I need to discuss this with the TA too.
+
 ## Todo
 
 - Find in-classroom mechanism to pace learners
 - Find in-classroom mechanism to group learners into singletons or duos
 - Find in-classroom mechanism for cold calling: do pseudo-randomly?
+- Find in-classroom mechanism for anonymous evaluation
 
 ### Create evaluation
 
